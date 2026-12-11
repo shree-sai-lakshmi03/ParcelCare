@@ -1,0 +1,10 @@
+Website Stack- 
+
+Frontend	React + TypeScript + Vite
+Styling	Tailwind CSS
+Backend	Python + Flask
+Database	SQLite + SQLAlchemy
+API communication	REST APIs
+Authentication	Flask sessions or secure token-based authentication
+Version control	Git + GitHub
+
